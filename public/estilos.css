@@ -1,0 +1,121 @@
+/* Estilos index.html */
+* {
+  margin: 0; /* Elimine los márgenes por defecto para que el formulario y título se alineen sin espacios */
+  padding: 0; /* Eliminé el relleno automático y así controlo los espacios */
+  box-sizing: border-box; /* Hice que el tamaño total de cada elemento (formulario, botones, títulos, etc.) sea justo el que defino */
+}
+
+
+/* Coloque el tipo de letra Arial, fondo blanco y centre todo el contenido */
+body {
+  font-family: Arial, sans-serif; 
+  background-color: #ffffff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column; 
+  justify-content: center; 
+  align-items: center; 
+  text-align: center; 
+  padding: 2rem; 
+  position: relative;
+  top: -30px; /* Subí un poco para que el formulario quedera más arriba */
+}
+
+
+ /* Coloque en grande el título principal de la página, en color negro y espaciado */
+h1 {
+  margin-bottom: 2rem;
+  font-size: 2.8rem; 
+  color: #000; 
+}
+
+/* Coloque el formulario como una tajerta con fondo blanco, esquinas redondeadas y sombra */
+form {
+  background-color: #fff; 
+  padding: 3rem; 
+  border-radius: 10px; 
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Coloque el campo de texto del formulario centrado, definí el tamaño del ancho, borde y en color turquesa */
+input[type="text"] {
+  display: block; 
+  width: 280px; 
+  font-size: 1.6rem; 
+  padding: 1rem; 
+  margin: 0 auto 1.5rem auto; 
+  border: 1px solid #00bcd4; 
+  border-radius: 5px;
+}
+
+/* ilumine en color turquesa el campo de texto del formulario, al ingresar un animal o cualquier texto */
+input[type="text"]:focus {
+  outline: 2px solid #00bcd4; 
+}
+
+/* Coloque el botón del formulario en grande en color turquesa con el texto en blanco y mismo ancho que el input */
+button {
+  display: block; 
+  width: 280px;
+  padding: 1rem; 
+  font-size: 1.6rem; 
+  background-color: #00bcd4; 
+  color: white;
+  border: none; 
+  border-radius: 5px; 
+  cursor: pointer;
+}
+
+/* Coloque el botón de volver atras del mismo estilo que el botón del formulario, ajustando el tamaño y el espacio superior */
+.btn-volver {
+  display: inline-block; 
+  padding: 0.8rem 1.5rem; 
+  font-size: 1.6rem; 
+  background-color: #00bcd4; 
+  color: white; 
+  border-radius: 5px; 
+  text-decoration: none; 
+  cursor: pointer; 
+  margin-top: 2rem; 
+}
+
+/* Estilos vista animal.html */
+/* Coloque el mismo tipo de letra arial, color de fondo blanco y centre todo igual */
+body.animal {
+  font-family: Arial, sans-serif; 
+  background-color: #fff; 
+  display: flex; 
+  flex-direction: column; 
+  justify-content: center;
+  align-items: center; 
+  min-height: 100vh; 
+  text-align: center; 
+  padding: 2rem; 
+}
+
+
+/* Coloque el titulo más grande y con espacio debajo para separar del resultado */
+body.animal h1 {
+  font-size: 3rem; 
+  margin-bottom: 3rem; 
+}
+
+/* Coloque el nombre del resultado en grande, en color rosa fuerte y en negrita para destacarlo */
+body.animal h2 {
+  font-size: 3rem; 
+  color: #e91e63; 
+  margin-bottom: 4rem; 
+  font-weight: bold; 
+}
+
+/* Coloque el botón de volver atrás más grande, en color turquesa, ajuste el tamaño que el del index (formulario) para resaltar la acción */
+body.animal .btn-volver {
+  display: inline-block; 
+  padding: 1rem 2rem; 
+  font-size: 1.6rem; 
+  background-color: #00bcd4; 
+  color: white; 
+  border-radius: 6px; 
+  text-decoration: none; 
+  margin-top: 2rem; 
+}

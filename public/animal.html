@@ -1,0 +1,20 @@
+<!-- coloque la estructura usando la etiqueta doctype de html -->
+<!doctype html>
+<html lang="es"> <!-- esto quiere decir que está en español -->
+    <head>
+        <title>Animal ingresado</title>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="estilos.css"> <!-- esta es la etiqueta link que conecta con los estilos -->
+    </head>
+    <body class="animal"> <!-- defini la etiqueta body el cuerpo , con clase animal para mostrar la página de resultado -->
+        <h1>Tu animal favorito es:</h1> <!-- coloque el título principal usando la etiqueta h1 -->
+        <h2 id="animal"></h2> <!-- defini la etiqueta h2 donde se va a mostrar el nombre del animal que se ingresa -->
+        <a href="index.html" class="btn-volver">atrás</a> <!-- coloque la etiqueta a como enlace para volver atrás a la página index o formulario -->
+
+        <script>
+            const params = new URLSearchParams(window.location.search);   // lo use para leer lo que viene en la dirección del navegador 
+            const animal = params.get("animal") || "No ingresado";  // defini la constante animal, para que guardara lo que se ingresó 
+            document.getElementById("animal").textContent = animal; // lo use para buscar la etiqueta que tiene ese id animal y ponerle el texto que se obtuvo
+        </script>
+    </body>
+</html>

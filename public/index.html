@@ -1,0 +1,18 @@
+<!-- coloque la estructura usando la etiqueta doctype de html -->
+<!doctype html> 
+<html lang="es"> <!-- Esto quiere decir que esta en español -->
+<head>
+    <title>Animal favorito</title>  <!-- coloque el título en la pestaña del navegador usando la etiqueta title y conecté los estilos.css -->
+    <meta charset="UTF-8"> 
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body> <!-- definí la etiqueta body el cuerpo de la página donde se muestra el formulario -->
+    <h1>Ingresa tu animal favorito</h1>
+    <form action="/mostrar" method="POST"> <!-- definí el formulario usando la etiqueta form para enviar los datos al servidor con método post -->
+        <input type="text" name="animal" placeholder="Animal" required> <!-- definí el campo de texto usando la etiqueta input del formulario para ingresar el animal -->
+        <button type="submit">Enviar</button> <!-- definí el botón usando la etiqueta button para mandar los datos ingresados -->
+    </form>
+</body>
+</html>
+
+ 
